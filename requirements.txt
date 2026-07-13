@@ -1,0 +1,22 @@
+# Core data & numerics
+pandas>=2.0
+numpy>=1.24
+
+# Data source: Yahoo Finance downloader
+yfinance>=0.2.40
+
+# Plotting
+matplotlib>=3.7
+plotly>=5.18
+
+# Classical econometrics
+arch>=6.3          # GARCH / EGARCH / GJR-GARCH family
+statsmodels>=0.14  # general time-series stats utilities
+
+# Machine learning
+scikit-learn>=1.3
+torch>=2.2         # deep learning (LSTM, Transformer)
+
+# Notebooks
+jupyter>=1.0
+ipykernel>=6.29

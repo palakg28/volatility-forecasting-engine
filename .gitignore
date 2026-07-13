@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Data — large and re-downloadable via yfinance; don't bloat the repo
+data/*
+!data/.gitkeep
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Jupyter / OS cruft
+.DS_Store
+
+# Model checkpoints & large artifacts (keep results small & curated)
+*.pt
+*.pth
+*.h5
